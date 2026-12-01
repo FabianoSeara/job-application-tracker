@@ -27,14 +27,14 @@ No Node.js, no `npm install`, no build step. Just serve `index.html` through a l
    ```
 3. Open `http://localhost:8000` in your browser
 
- Project structure
+## Project structure
 
-```
+```text
   index.html   # page structure and imports
   style.css    # global styles
   app.jsx      # React component (logic and UI)
 ```
 
- Notes
+## Notes
 
 Data is stored locally in the browser (`localStorage`), so it isn't shared across devices or visible to other people who open the project.
